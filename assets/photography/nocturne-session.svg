@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050512"/>
+      <stop offset="50%" stop-color="#0E1333"/>
+      <stop offset="100%" stop-color="#04040C"/>
+    </linearGradient>
+    <radialGradient id="neon" cx="70%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="#7C8BEF" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#2A2F6A" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#070720" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#night)"/>
+  <rect x="200" y="120" width="280" height="560" rx="40" fill="#C9A86A" opacity="0.08"/>
+  <rect x="720" y="80" width="220" height="360" rx="36" fill="#C9A86A" opacity="0.12"/>
+  <ellipse cx="880" cy="340" rx="300" ry="220" fill="url(#neon)"/>
+  <circle cx="520" cy="360" r="28" fill="#FF5A77" opacity="0.3"/>
+  <circle cx="1060" cy="540" r="24" fill="#8EC6FF" opacity="0.25"/>
+  <rect x="0" y="0" width="1200" height="800" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="10" rx="30"/>
+</svg>

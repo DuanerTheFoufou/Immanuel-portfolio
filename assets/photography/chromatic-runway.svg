@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101424"/>
+      <stop offset="50%" stop-color="#2B2F55"/>
+      <stop offset="100%" stop-color="#0A0B12"/>
+    </linearGradient>
+    <radialGradient id="glowRunway" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#D3B48A" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#1B1422" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="420" rx="500" ry="300" fill="url(#glowRunway)" opacity="0.75"/>
+  <path d="M200 780 L600 560 L1000 780 Z" fill="#C9A86A" opacity="0.1"/>
+  <rect x="100" y="120" width="300" height="180" rx="24" fill="#FFFFFF" opacity="0.05"/>
+  <rect x="800" y="160" width="180" height="120" rx="24" fill="#F2D5A3" opacity="0.12"/>
+  <circle cx="940" cy="500" r="30" fill="#6A7BD8" opacity="0.2"/>
+  <rect x="0" y="0" width="1200" height="800" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="10" rx="32"/>
+</svg>

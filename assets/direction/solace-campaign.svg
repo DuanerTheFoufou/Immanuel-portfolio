@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="solaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0B"/>
+      <stop offset="50%" stop-color="#1A2A26"/>
+      <stop offset="100%" stop-color="#060606"/>
+    </linearGradient>
+    <radialGradient id="solaceGlow" cx="40%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#A2D6C2" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#1A2A26" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#060606" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#solaceBg)"/>
+  <ellipse cx="480" cy="360" rx="320" ry="220" fill="url(#solaceGlow)"/>
+  <rect x="720" y="200" width="220" height="320" rx="48" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="940" cy="240" r="32" fill="#C9A86A" opacity="0.25"/>
+  <circle cx="1020" cy="500" r="24" fill="#A2D6C2" opacity="0.2"/>
+  <rect x="0" y="0" width="1200" height="700" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="8" rx="26"/>
+</svg>
