@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: 'Inter', 'Satoshi', system-ui, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Default Theme (Light/Classic) */
+    --color-canvas: #F7F5F0;
+    --color-parchment: #ECE6DA;
+    --color-mist: #FDFCF9;
+    --color-ink: #1B1B1E;
+    --color-stone: #5C6069;
+    --color-gold: #C9A86A;
+    --color-amber: #E4C995;
+    --color-blush: #F5E6D8;
+
+    /* Default RGB values for opacity support */
+    --rgb-canvas: 247, 245, 240;
+    --rgb-parchment: 236, 230, 218;
+    --rgb-mist: 253, 252, 249;
+    --rgb-ink: 27, 27, 30;
+    --rgb-stone: 92, 96, 105;
+    --rgb-gold: 201, 168, 106;
+    --rgb-amber: 228, 201, 149;
+    --rgb-blush: 245, 230, 216;
+  }
+
+  :root[data-theme='blade-runner'] {
+    /* Blade Runner Theme (Cyberpunk/Dark) */
+    --color-canvas: #050505;
+    --color-parchment: #121212;
+    --color-mist: #0A0A0A;
+    --color-ink: #E0E0E0;
+    --color-stone: #888888;
+    --color-gold: #FF00FF;
+    /* Neon Magenta */
+    --color-amber: #00FFFF;
+    /* Neon Cyan */
+    --color-blush: #1F1F1F;
+
+    /* RGB values for opacity support */
+    --rgb-canvas: 5, 5, 5;
+    --rgb-parchment: 18, 18, 18;
+    --rgb-mist: 10, 10, 10;
+    --rgb-ink: 224, 224, 224;
+    --rgb-stone: 136, 136, 136;
+    --rgb-gold: 255, 0, 255;
+    --rgb-amber: 0, 255, 255;
+    --rgb-blush: 31, 31, 31;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  body {
+    @apply bg-canvas text-ink min-h-screen;
+  }
+
+  a {
+    @apply text-ink transition-colors duration-300 hover:text-stone;
+  }
+
+  ::selection {
+    background-color: rgba(228, 201, 149, 0.4);
+    color: #1B1B1E;
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="auroraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061020"/>
+      <stop offset="50%" stop-color="#0C2338"/>
+      <stop offset="100%" stop-color="#03060C"/>
+    </linearGradient>
+    <radialGradient id="auroraLight" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#85AEDD" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#2B3C5C" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#060A14" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#auroraBg)"/>
+  <ellipse cx="450" cy="360" rx="300" ry="340" fill="url(#auroraLight)"/>
+  <path d="M180 1020 C320 900 580 900 720 1020" stroke="#C9A86A" stroke-opacity="0.25" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <circle cx="620" cy="420" r="24" fill="#F0D5A3" opacity="0.2"/>
+  <circle cx="280" cy="500" r="18" fill="#7A9DD4" opacity="0.18"/>
+  <rect x="0" y="0" width="900" height="1200" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="12" rx="28"/>
+</svg>

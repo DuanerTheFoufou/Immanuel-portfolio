@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="hymnBg" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#05060D"/>
+      <stop offset="50%" stop-color="#11143A"/>
+      <stop offset="100%" stop-color="#04050A"/>
+    </linearGradient>
+    <linearGradient id="hymnBars" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9A86A" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C9A86A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#hymnBg)"/>
+  <g opacity="0.25">
+    <rect x="180" y="120" width="60" height="420" rx="28" fill="url(#hymnBars)"/>
+    <rect x="260" y="120" width="60" height="420" rx="28" fill="url(#hymnBars)"/>
+    <rect x="340" y="120" width="60" height="420" rx="28" fill="url(#hymnBars)"/>
+    <rect x="420" y="120" width="60" height="420" rx="28" fill="url(#hymnBars)"/>
+  </g>
+  <ellipse cx="860" cy="320" rx="260" ry="220" fill="#6A7BD8" opacity="0.25"/>
+  <circle cx="980" cy="420" r="32" fill="#C9A86A" opacity="0.35"/>
+  <rect x="700" y="180" width="220" height="320" rx="40" fill="#FFFFFF" opacity="0.05"/>
+  <rect x="0" y="0" width="1200" height="700" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="8" rx="26"/>
+</svg>
